@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">All_Controls_App</string>
+
+    <string-array name="names">
+        <item>JAVA</item>
+        <item>PHP</item>
+        <item>HTML</item>
+    </string-array>
+</resources>
